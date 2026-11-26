@@ -24,6 +24,12 @@
 |---|---|---|
 | Aula 4 | Mini-projeto Jogo da Calculadora: prompt, código inicial, análise crítica, testes e refatoração | [md](unidade2/aula4-calculadora.md) · [py](unidade2/aula4-calculadora.py) |
 
+### Unidade 4 · Agentes de IA e Ética Aplicada (Projeto Final)
+
+| Projeto | Tema | Arquivos |
+|---|---|---|
+| Tutor de SQL/Dados | Agente de IA com Gemini (4 camadas, sandbox SQL somente leitura), análise de viés e ética, plano de testes e roteiro de apresentação | [pasta](unidade4/projeto_tutor_sql/) · [especificação](unidade4/projeto_tutor_sql/docs/especificacao.md) · [ética e viés](unidade4/projeto_tutor_sql/docs/etica_e_vies.md) · [notebook](unidade4/projeto_tutor_sql/notebooks/tutor_sql.ipynb) |
+
 ---
 
 ## Estrutura
@@ -37,9 +43,11 @@
 │   ├── atividade2.md
 │   ├── atividade2.pdf
 │   └── atividade3.md
-└── unidade2/
-    ├── aula4-calculadora.md
-    └── aula4-calculadora.py
+├── unidade2/
+│   ├── aula4-calculadora.md
+│   └── aula4-calculadora.py
+└── unidade4/
+    └── projeto_tutor_sql/   (src, tests, notebooks, docs)
 ```
 
 ## Executar
@@ -49,3 +57,5 @@ O jogo da calculadora usa apenas a biblioteca padrão do Python 3 e é interativ
 ```bash
 python3 unidade2/aula4-calculadora.py
 ```
+
+O Tutor de SQL/Dados (Unidade 4) tem instruções próprias em [unidade4/projeto_tutor_sql/README.md](unidade4/projeto_tutor_sql/README.md).
